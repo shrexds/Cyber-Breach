@@ -1,0 +1,94 @@
+*{
+    color: #00ff99;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body{
+    background-color: #080d12;
+    margin: 0;
+}
+
+header{
+    text-align: center;
+    padding: 30px;
+    border-bottom: 1px solid #145c43;
+}
+header h1{
+    font-size:36px;
+    margin-top: 0;
+}
+
+section{
+    background-color: #101a22;
+    padding: 20px;
+    border: 1px solid #145c43;
+    border-radius: 8px;
+}
+
+section h2{
+    font-size:20px;
+}
+
+section div{
+    background-color: #050807;
+    padding: 15px;
+    border: 1px solid #145c43;
+    border-radius: 5px;
+}
+section div p{
+    font-size: 13px;
+    margin: 5px 0;
+}
+section input{
+    width: 100%;
+    padding: 12px;
+    background: #080d12;
+    color:#00ff99;
+    border: 1px solid #145c43;
+    border-radius: 5px;
+    font-family:monospace;
+}
+
+button{
+    background-color: #08e98f;
+    color: #080d12;
+    padding: 12px 25px;
+    border:none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor:pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #05a465;
+
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+main section {
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 250px;
+}
+.mission-action {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+}
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    main section {
+        width: 100%;
+        min-width: 0;
+    }
+}
