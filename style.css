@@ -1,18 +1,36 @@
+/* CYBER//BREACH COLOR PALETTE */
+:root {
+    --bg-primary: #0B1020;
+    --bg-card: #171F35;
+    --bg-terminal: #080D19;
+
+    --neon-blue: #55D6FF;
+    --button-blue: #0066A8;
+    --button-hover: #168DB8;
+
+    --border-blue: #343F68;
+
+    --text-primary: #F1F3FF;
+    --text-secondary: #A3AEC9;
+    --text-muted: #7584A5;
+}
+
+/* GLOBAL SETTINGS */
 *{
-    color: #00ff99;
+    color:var(--text-primary);
     box-sizing: border-box;
     font-family: monospace;
 }
 
 body{
-    background-color: #080d12;
+    background-color: var(--bg-primary);
     margin: 0;
 }
 
 header{
     text-align: center;
     padding: 30px;
-    border-bottom: 1px solid #145c43;
+    border-bottom: 1px solid var(--border-blue);
 }
 header h1{
     font-size:36px;
@@ -20,9 +38,9 @@ header h1{
 }
 
 section{
-    background-color: #101a22;
+    background-color: var(--bg-card);
     padding: 20px;
-    border: 1px solid #145c43;
+    border: 1px solid var(--border-blue);
     border-radius: 8px;
 }
 
@@ -31,9 +49,9 @@ section h2{
 }
 
 section div{
-    background-color: #050807;
+    background-color: var(--bg-terminal);
     padding: 15px;
-    border: 1px solid #145c43;
+    border: 1px solid var(--border-blue);
     border-radius: 5px;
 }
 section div p{
@@ -43,26 +61,36 @@ section div p{
 section input{
     width: 100%;
     padding: 12px;
-    background: #080d12;
-    color:#00ff99;
-    border: 1px solid #145c43;
+    background: var(--bg-primary);
+    color:var(--neon-blue);
+    border: 1px solid var(--border-blue);
     border-radius: 5px;
     font-family:monospace;
 }
 
-button{
-    background-color: #08e98f;
-    color: #080d12;
+/* START BUTTON STYLING*/
+#start-mission-btn {
+    background: var(--button-blue);
+    color: var(--text-primary);
     padding: 12px 25px;
-    border:none;
-    border-radius: 5px;
     font-weight: bold;
+    border-radius: 5px;
+    border: 1px solid var(--neon-blue);
+    letter-spacing: 2px;
     cursor:pointer;
-    transition: background-color 0.3s ease;
+    box-shadow: 0 0 10px rgba(85, 214, 255, 0.25);
+    transition: all 0.3s ease;
 }
-button:hover {
-    background-color: #05a465;
 
+#start-mission-btn:hover {
+    background: var(--button-hover);
+    color: var(--bg-primary);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px var(--neon-blue);
+}
+
+#start-mission-btn:active {
+    transform: translateY(0);
 }
 
 main {
@@ -91,4 +119,81 @@ main section {
         width: 100%;
         min-width: 0;
     }
+}
+
+/* PLAYER REGISTRATION SCREEN */
+#registration-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg-primary);
+    color: var(--neon-blue);
+    font-family: Consolas, monospace;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#registration-screen h1 {
+    font-size: 42px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px var(--neon-blue);
+    margin-bottom: 10px;
+}
+
+#registration-screen h2 {
+    font-size: 18px;
+    letter-spacing: 4px;
+    color: var(--text-secondary);
+    margin-bottom: 35px;
+}
+
+#player-name-input {
+    width: 280px;
+    max-width: 100%;
+    padding: 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--neon-blue);
+    color: var(--neon-blue);
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+#player-name-input:focus {
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+#player-name-input::placeholder {
+    color: var(--text-muted);
+}
+
+#register-btn {
+    margin-top: 20px;
+    padding: 14px 25px;
+    background: transparent;
+    color: var(--neon-blue);
+    border: 1px solid var(--neon-blue);
+    font-family: Consolas, monospace;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#register-btn:hover {
+    background: var(--neon-blue);
+    color: var(--bg-primary);
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+/* GAME-DASHBOARD */
+#game-dashboard {
+    width: 100%;
+}
+#game-dashboard main {
+    margin-top: 30px;
 }
