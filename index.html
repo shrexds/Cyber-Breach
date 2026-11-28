@@ -8,15 +8,23 @@
         <script src="script.js" defer></script>
     </head>
     <body>
-        <header>
-           <h1>CYBER//BREACH</h1> 
-           <p>System Status: ONLINE</p>
-           <p>Player ID: SHREXDS</p>
-        </header>
+        <div id="registration-screen">
+            <h1>CYBER//BREACH</h1>
+            <h2>PLAYER REGISTRATION</h2>
+            <input type="text" id="player-name-input" placeholder="Enter your username...">
+            <button type="button" id="register-btn">INITIALIZE PLAYER</button>
+        </div>
+
+        <div id="game-dashboard">
+            <header>
+                <h1>CYBER//BREACH</h1> 
+                <p>System Status: ONLINE</p>
+                <p>Player ID: CELEST</p>
+            </header>
         <main>
             <section>
                 <h2>PLAYER STATUS</h2>
-                <h3>Player Name: Shrexds</h3>
+                <h3>Player Name: CELEST</h3>
                 <p>Level: 01</p>
                 <p>XP: 0</p>
                 <p>Credits: 500</p>
@@ -25,7 +33,7 @@
 
             <section>
                 <h2>ROOT TERMINAL</h2>
-                <div>
+                <div id="terminal-output">
                     <p>SYSTEM INITIALIZED</p>
                     <p>CONNECTION ESTABLISHED</p>
                     <p>WAITING FOR COMMAND...</p>
@@ -42,8 +50,10 @@
             </section>
 
             <div class="mission-action">
-                <button type="button">START MISSION</button>
+                <button type="button" id="start-mission-btn">START MISSION</button>
             </div>
         </main>
+    </div>
     </body>
 </html>
+
