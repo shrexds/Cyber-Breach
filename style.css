@@ -17,14 +17,46 @@
 
 /* GLOBAL SETTINGS */
 *{
-    color:var(--text-primary);
     box-sizing: border-box;
     font-family: monospace;
 }
 
 body{
-    background-color: var(--bg-primary);
     margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+button {
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 12px 20px;
+    background: var(--button-blue);
+    color: var(--text-primary);
+    border: 1px solid var(--neon-blue);
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: var(--button-hover);
+    box-shadow: 0 0 12px rgba(85, 214, 255, 0.5);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+input {
+    font-family: inherit;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(85, 214, 255, 0.4);
+}
+
+input::placeholder {
+    color: var(--text-muted);
 }
 
 header{
@@ -35,6 +67,7 @@ header{
 header h1{
     font-size:36px;
     margin-top: 0;
+    color: var(--neon-blue);
 }
 
 section{
@@ -46,9 +79,11 @@ section{
 
 section h2{
     font-size:20px;
+    color: var(--neon-blue);
 }
 
-section div{
+section > div{
+    /* '>' targets only direct child div elements instead of every nested div.*/
     background-color: var(--bg-terminal);
     padding: 15px;
     border: 1px solid var(--border-blue);
@@ -68,31 +103,31 @@ section input{
     font-family:monospace;
 }
 
-/* START BUTTON STYLING*/
-#start-mission-btn {
+/* ACCESS MISSIONs BUTTON STYLING*/
+#access-mission-btn {
     background: var(--button-blue);
     color: var(--text-primary);
-    padding: 12px 25px;
+    padding: 15px 40px;
+    font-size: 16px;
     font-weight: bold;
     border-radius: 5px;
     border: 1px solid var(--neon-blue);
     letter-spacing: 2px;
-    cursor:pointer;
     box-shadow: 0 0 10px rgba(85, 214, 255, 0.25);
     transition: all 0.3s ease;
 }
 
-#start-mission-btn:hover {
+#access-mission-btn:hover {
     background: var(--button-hover);
     color: var(--bg-primary);
     transform: translateY(-3px);
     box-shadow: 0 0 20px var(--neon-blue);
 }
 
-#start-mission-btn:active {
+#access-mission-btn:active {
     transform: translateY(0);
 }
-
+/* main dashboard layout */
 main {
     display: flex;
     flex-wrap: wrap;
@@ -102,14 +137,19 @@ main {
     padding: 0 20px;
 }
 main section {
-    flex: 1 1 calc(33.333% - 20px);
-    min-width: 250px;
+    flex: 1 1 300px;
+    min-width: 0;
 }
 .mission-action {
     flex: 0 0 100%;
     display: flex;
     justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    padding: 20px;
 }
+
+
 @media (max-width: 768px) {
     main {
         flex-direction: column;
@@ -129,11 +169,8 @@ main section {
     justify-content: center;
     align-items: center;
     background: var(--bg-primary);
-    color: var(--neon-blue);
-    font-family: Consolas, monospace;
     text-align: center;
     padding: 20px;
-    box-sizing: border-box;
 }
 
 #registration-screen h1 {
@@ -160,7 +197,6 @@ main section {
     font-family: Consolas, monospace;
     font-size: 15px;
     outline: none;
-    box-sizing: border-box;
 }
 
 #player-name-input:focus {
@@ -180,7 +216,6 @@ main section {
     font-family: Consolas, monospace;
     font-weight: bold;
     letter-spacing: 2px;
-    cursor: pointer;
     transition: 0.3s;
 }
 
@@ -193,7 +228,23 @@ main section {
 /* GAME-DASHBOARD */
 #game-dashboard {
     width: 100%;
+    animation: dashboardEntry 0.5s ease-out;
 }
 #game-dashboard main {
-    margin-top: 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
 }
+
+/* Dashboard entry animation */
+
+@keyframes dashboardEntry{
+    from{
+        opacity: 0;
+        transform: translateY(12px) scale(0.97);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+

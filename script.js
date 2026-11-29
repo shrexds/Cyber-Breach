@@ -4,13 +4,16 @@ console.log("CYBER//BREACH SYSTEM INITIALIZED");
 const registrationScreen = document.getElementById("registration-screen");
 const playerNameInput = document.getElementById("player-name-input");
 const registerButton = document.getElementById("register-btn");
+//game dashboard
 const gameDashboard = document.getElementById("game-dashboard");
 const terminal = document.getElementById("terminal-output");
+const dashboardPlayerName = document.getElementById("dashboard-player-name");
+const accessMissionButton = document.getElementById("access-mission-btn");
 
 //player data
 let playerName="";
 
-//hide the game dashboard
+//hide the game dashboard initially
 gameDashboard.style.display="none";
 
 //registration event
@@ -20,6 +23,8 @@ registerButton.addEventListener("click", function(){
         alert("ERROR: USERNAME REQUIRED");
         return;
     }
+    dashboardPlayerName.textContent=playerName;
+
     registrationScreen.style.display="none";
     gameDashboard.style.display="block";
 
@@ -38,3 +43,20 @@ registerButton.addEventListener("click", function(){
         terminal.appendChild(paragraph);
     });
 });
+
+//missions screen
+const missionScreen = document.getElementById("mission-screen");
+
+//hide the mission-screen intitially
+missionScreen.style.display ="none";
+// MISSION SELECTION ELEMENTS
+const selectMission1 = document.getElementById("select-mission-1");
+const selectMission2 = document.getElementById("select-mission-2");
+
+//opening the mission-dashboard-screen
+accessMissionButton.addEventListener("click",function(){
+    gameDashboard.style.display="none";
+    missionScreen.style.display="block";
+});
+
+
