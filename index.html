@@ -7,7 +7,9 @@
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
     </head>
+
     <body>
+        <!--Registration Screen-->
         <div id="registration-screen">
             <h1>CYBER//BREACH</h1>
             <h2>PLAYER REGISTRATION</h2>
@@ -15,45 +17,114 @@
             <button type="button" id="register-btn">INITIALIZE PLAYER</button>
         </div>
 
+        <!--Game Dashboard-->
         <div id="game-dashboard">
             <header>
                 <h1>CYBER//BREACH</h1> 
                 <p>System Status: ONLINE</p>
-                <p>Player ID: CELEST</p>
+                <p>Player ID: pi0021298ox</p>
             </header>
-        <main>
-            <section>
-                <h2>PLAYER STATUS</h2>
-                <h3>Player Name: CELEST</h3>
-                <p>Level: 01</p>
-                <p>XP: 0</p>
-                <p>Credits: 500</p>
-                <p>Reputation: 0</p>
-            </section>
 
-            <section>
-                <h2>ROOT TERMINAL</h2>
-                <div id="terminal-output">
-                    <p>SYSTEM INITIALIZED</p>
-                    <p>CONNECTION ESTABLISHED</p>
-                    <p>WAITING FOR COMMAND...</p>
+            <main>
+                <section>
+                    <h2>PLAYER STATUS</h2>
+                    <h3>Player Name: <span id="dashboard-player-name"></span></h3>
+                    <p>Level: 01</p>
+                    <p>XP: 0</p>
+                    <p>Credits: 500</p>
+                    <p>Reputation: 0</p>
+                </section>
+
+                <section>
+                    <h2>ROOT TERMINAL</h2>
+                    <div id="terminal-output">
+                        <p>Building Profile</p>
+                    </div>
+                    <input type="text" placeholder="Enter command...">
+                </section>
+
+                <section>
+                    <h2>AVAILABLE MISSIONS</h2>
+
+                    <h3>CB-001 | FIRST BREACH</h3>
+                    <p>INFILTRATE AN UNSECURE CORPORATE SERVER</p>
+                    <p>DIFFICULTY: EASY</p>
+                    <p>REWARD: 100 CREDITS</p>
+
+                    <h3>CB-002 | DIGITAL FOOTPRINT</h3>
+                    <p>INVESTIGATE A SUSPICIOUS NETWORK</p>
+                    <p>DIFFICULTY: BEGINNER</p>
+                    <p>REWARD: 200 CREDITS</p>
+                </section>
+
+                <!--MISSION ACCESS BUTTON-->
+                <div class="mission-action">
+                    <button type="button" id="access-mission-btn">ACCESS MISSION CONTROL</button>
                 </div>
-                <input type="text" placeholder="Enter command...">
-            </section>
+            </main>
+        </div>
 
-            <section>
-                <h2>AVAILABLE MISSIONS</h2>
-                <h3>FIRST BREACH</h3>
-                <p>Infiltrate an unsecured corporate server.</p>
-                <p>Difficulty: EASY</p>
-                <p>Reward: 100 CREDITS</p>
-            </section>
+        <!--Mission Screen-->
+        <div id="mission-screen">
+            <header>
+                <h1>CYBER//BREACH</h1>
+                <h2>MISSION CONTROL</h2>
+            </header>
 
-            <div class="mission-action">
-                <button type="button" id="start-mission-btn">START MISSION</button>
-            </div>
-        </main>
-    </div>
+            <main>
+                <section>
+                    <div>
+                        <h2>FIRST BREACH</h2>
+                        <div>
+                            <p>MISSION ID: CB-001</p>
+                            <p>MISSION: INFILTRATE AN UNSECURE CORPORATE SERVER</p>
+                            <p>DIFFICULTY: BEGINNER</p>
+                            <p>STATUS: AVAILABLE</p>
+                            <p>REWARD: 100 CREDITS</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>TASKS TO COMPLETE</h3>
+                        <div>
+                            <p>> Identify the target server.</p>
+                            <p>> Perform basic reconnaissance.</p>
+                            <p>> Identify potential security weaknesses.</p>
+                            <p>> Submit the mission report.</p>
+                        </div>
+                    </div>
+                    <div class="mission-action">
+                        <button type="button" id="select-mission-1">SELECT MISSION</button>
+                    </div>
+                </section>
+
+                <section>
+                    <div>
+                        <h2>DIGITAL FOOTPRINT</h2>
+                        <div>
+                            <p>MISSION ID: CB-002</p>
+                            <p>MISSION: INVESTIGATE AND TRACE A SUSPICIOUS NETWORK DIGITAL FOOTPRINT</p>
+                            <p>DIFFICULTY: BEGINNER</p>
+                            <p>STATUS: AVAILABLE</p>
+                            <p>REWARD: 200 CREDITS</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3>TASKS TO COMPLETE</h3>
+                        <div>
+                            <p>> Analyze network traffic</p>
+                            <p>> Identify suspicious connections</p>
+                            <p>> Examine source and destination IP addresses.</p>
+                            <p>> Prepare an investigation report</p>
+                        </div>
+                    </div>
+                    <div class="mission-action">
+                        <button type="button" id="select-mission-2">SELECT MISSION</button>
+                    </div>
+                </section>
+            </main>
+        </div>
     </body>
 </html>
 
